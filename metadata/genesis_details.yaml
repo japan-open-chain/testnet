@@ -37,8 +37,10 @@ forks:
   muir_glacier: 0
   berlin: 1330295
   london: 1330295
-  # The merge is scheduled at TERMINAL_TOTAL_DIFFICULTY 31123684 (~2026-09-07);
-  # Shanghai and later are not. See ./config.yaml and ../README.md#beacon-chain.
+  # Post-merge forks activate on a timestamp, not a block. See ./config.yaml
+  # and ../README.md#beacon-chain.
+  shanghai: 1797400825  # 2026-12-16T06:00:25Z, CAPELLA_FORK_EPOCH 118383
+  # Cancun and later are not scheduled.
 
 # Merge
 merge:

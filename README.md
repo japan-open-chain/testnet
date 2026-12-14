@@ -54,6 +54,7 @@ clique:
     - 0x34facaa6747bec72f8119f79cc78a7b6f0539b6b
 berlin_block: 1330295
 london_block: 1330295
+shanghai_time: 1797400825     # 2026-12-16T06:00:25Z, = CAPELLA_FORK_EPOCH 118383
 ```
 
 The full machine-readable form, including every fork block and the allocation
@@ -188,8 +189,8 @@ the eth1 block carrying the 2nd deposit (block `19267265`) plus
 | `genesis_validators_root` | `0x93531a50099acd3f91c38790b944b5e034f0f35c48ce3e06d6dacc782c78b19d` |
 | Validators at genesis | `2` (= `MIN_GENESIS_ACTIVE_VALIDATOR_COUNT`) |
 | `GENESIS_FORK_VERSION` | `0x00002761` — low bytes are chain id `10081` |
-| Forks scheduled | Altair epoch 5, Bellatrix epoch 10 |
-| Forks disabled | Capella onwards, at `2**64-1` |
+| Forks scheduled | Altair epoch 5, Bellatrix epoch 10, **Capella epoch 118383** (2026-12-16T06:00:25Z, `shanghaiTime` `1797400825`) |
+| Forks disabled | Deneb onwards, at `2**64-1` |
 | `TERMINAL_TOTAL_DIFFICULTY` | `31123684` — set 2026-09-05 |
 
 With 2 validators the chain finalizes, but finality stops if either drops —
